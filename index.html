@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Giovanna & Kauã ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+font-family:Poppins,sans-serif;
+overflow-x:hidden;
+}
+
+section{
+padding:80px 10%;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("capa.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero-content{
+max-width:800px;
+animation:fadeIn 2s ease;
+}
+
+.hero h1{
+font-size:5rem;
+font-family:'Cormorant Garamond', serif;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.3rem;
+opacity:.9;
+}
+
+.start-btn{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+font-size:1rem;
+cursor:pointer;
+background:#f5c6d6;
+color:black;
+font-weight:bold;
+transition:.3s;
+}
+
+.start-btn:hover{
+transform:scale(1.05);
+}
+
+.timer{
+text-align:center;
+background:#151515;
+}
+
+.timer h2{
+font-family:'Cormorant Garamond';
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.counter{
+font-size:1.5rem;
+line-height:2.2rem;
+}
+
+.story{
+max-width:900px;
+margin:auto;
+}
+
+.chapter{
+margin-bottom:120px;
+}
+
+.chapter img{
+width:100%;
+border-radius:25px;
+margin:30px 0;
+box-shadow:0 20px 50px rgba(0,0,0,.5);
+}
+
+.chapter h2{
+font-size:3rem;
+font-family:'Cormorant Garamond';
+margin-bottom:20px;
+color:#ffd7e2;
+}
+
+.chapter p{
+font-size:1.15rem;
+line-height:2rem;
+opacity:.95;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.04);
+}
+
+.letter{
+background:linear-gradient(135deg,#1c1c1c,#111);
+padding:80px;
+border-radius:30px;
+max-width:900px;
+margin:auto;
+box-shadow:0 10px 50px rgba(255,192,203,.15);
+}
+
+.letter h2{
+font-size:3rem;
+margin-bottom:30px;
+font-family:'Cormorant Garamond';
+}
+
+.letter p{
+line-height:2rem;
+font-size:1.15rem;
+}
+
+footer{
+padding:80px 20px;
+text-align:center;
+font-size:1.2rem;
+}
+
+.heart{
+font-size:3rem;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+50%{
+transform:scale(1.2);
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio id="music">
+<source src="barcelona.mp3" type="audio/mp3">
+</audio>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Giovanna & Kauã ❤️</h1>
+
+<p>
+Desde 21 de Agosto de 2019
+</p>
+
+<p style="margin-top:20px;">
+"A melhor decisão da minha vida foi escolher você."
+</p>
+
+<button class="start-btn" onclick="playMusic()">
+Começar Nossa História
+</button>
+
+</div>
+
+</section>
+
+<section class="timer">
+
+<h2>Quanto tempo estamos juntos?</h2>
+
+<div class="counter" id="contador"></div>
+
+<section style="padding:40px 10%; text-align:center; background:#111;">
+
+<h2 style="font-family:'Cormorant Garamond'; font-size:2.5rem; margin-bottom:20px;">
+🎵 Nossa Música
+</h2>
+
+<p style="margin-bottom:25px;">
+A trilha sonora da nossa história.
+</p>
+
+<iframe
+width="100%"
+height="315"
+src="https://www.youtube.com/embed/jJDw1bPB2bc"
+title="Barcelona - L7NNON e PK"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen
+style="max-width:800px; border-radius:20px;">
+</iframe>
+
+</section>
+
+</section>
+
+<section class="story">
+
+<div class="chapter">
+
+<h2>Quando éramos desconhecidos</h2>
+
+<img src= "IMG_2449.jpeg">
+<p>
+
+É engraçado pensar em como o destino costuma agir as vezes, estudávamos na mesma escola, tinhamos
+amigos em comum.
+
+Nos víamos pelos corredores.
+
+Mas não nos falávamos
+
+pelo simples fato de nos acharmos metidos. Mas quem podeira imaginar que tudo mudaria por causa de
+um cadarço desamarrado?
+O que nenhum de nós imaginava era que o destino estava escrevendo o inicio da nossa história.
+
+</p>
+
+</div>
+
+<div class="chapter">
+
+<h2>O começo de tudo</h2>
+
+<p>
+
+No dia 21 de agosto de 2019 começou oficialmente a melhor parte da minha vida.
+
+Com o tempo, o amor cresceu.
+
+As conversas se multiplicaram.
+
+Os sonhos começaram a ser compartilhados.
+
+E eu fui entendendo que você seria muito mais do que uma namorada.
+
+Você se tornaria meu lar.
+
+</p>
+
+</div>
+
+<div class="chapter">
+
+<h2>Você</h2>
+
+<img src="2.jpeg">
+
+<p>
+
+Você foi minha melhor amiga.
+
+Minha parceira.
+
+Meu porto seguro.
+
+Minha paz nos dias difíceis.
+
+Meu sorriso nos dias felizes.
+
+Você me ensinou que amar é escolher a mesma pessoa todos os dias.
+
+</p>
+
+</div>
+
+<div class="chapter">
+
+<h2>Crescendo Juntos</h2>
+
+<img src="3.jpeg">
+
+<p>
+
+Nós mudamos.
+
+Nós amadurecemos.
+
+Nós enfrentamos desafios.
+
+Mas nunca deixamos de caminhar na mesma direção.
+
+E isso é o que torna nossa história tão especial.
+
+</p>
+
+</div>
+
+<div class="chapter">
+
+<h2>nossas memórias</h2>
+
+<div class="gallery">
+
+<img src="4.jpeg">
+<img src="5.jpeg">
+<img src="7.jpeg">
+<img src="6.jpeg">
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="letter">
+
+<h2>Uma Carta Para Você</h2>
+
+<p>
+
+Às vezes me pego pensando em tudo o que vivemos e, entre todas as lembranças que guardo com carinho, existe uma que sempre volta ao meu coração: a primeira vez em que conversamos em frente à sua casa. Se eu pudesse voltar no tempo apenas uma vez, voltaria para aquele instante. Voltaria para ouvir sua voz pela primeira vez, para sentir novamente aquela emoção inexplicável e, principalmente, para admirar mais uma vez o brilho dos seus olhos, um brilho que até hoje ilumina os meus dias.
+
+Desde então, você se tornou muito mais do que alguém especial para mim. Você foi como um anjo Serafim em minha vida, trazendo luz nos momentos escuros, esperança nos dias difíceis e amor quando eu mais precisava. Sua presença transformou minha caminhada e me fez enxergar a vida de uma forma mais bonita.
+
+Todo o tempo que passamos juntos tem sido o meu porto seguro. É ao seu lado que encontro paz quando o mundo parece agitado demais. É em seu abraço que encontro aconchego. É no seu carinho que encontro força. É no seu afeto que encontro um lar.
+
+Você se tornou o lugar para onde meu coração sempre quer voltar.
+
+E quando penso no futuro, não consigo imaginá-lo sem você. Porque cada sonho meu ficou mais bonito quando passou a incluir você. Cada plano ganhou mais sentido quando imaginei sua mão segurando a minha.
+
+Se Deus permitir, quero continuar construindo memórias ao seu lado, colecionando sorrisos, superando desafios e celebrando conquistas juntos. Quero que este amor continue crescendo a cada dia e quero ter o privilégio de passar o resto da minha vida ao seu lado, amando você, cuidando de você e escolhendo você, todos os dias.
+
+Obrigado por ser meu abrigo, minha paz, minha felicidade e o amor da minha vida.
+
+Feliz Dia dos Namorados.
+
+Eu te amo.
+
+❤️
+
+seu noivo apaixonado.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="heart">❤️</div>
+
+<p>
+Para sempre nós.
+</p>
+
+</footer>
+
+<script>
+
+function playMusic(){
+document.getElementById("music").play();
+window.scrollTo({
+top: window.innerHeight,
+behavior:'smooth'
+});
+}
+
+const inicio = new Date("2019-08-21");
+
+function atualizar(){
+
+const hoje = new Date();
+
+let diff = hoje - inicio;
+
+let dias = Math.floor(diff / (1000*60*60*24));
+
+let anos = Math.floor(dias / 365);
+
+let meses = Math.floor((dias % 365)/30);
+
+let resto = Math.floor((dias % 365)%30);
+
+document.getElementById("contador").innerHTML =
+`${anos} anos, ${meses} meses e ${resto} dias ❤️`;
+
+}
+
+atualizar();
+
+</script>
+
+</body>
+</html>
